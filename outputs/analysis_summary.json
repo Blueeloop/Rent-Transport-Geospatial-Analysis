@@ -1,0 +1,90 @@
+{
+  "listings": 508,
+  "cities": {
+    "Abuja": 265,
+    "Lagos": 243
+  },
+  "neighbourhoods": 83,
+  "overall_model": {
+    "r_squared": 0.5139084914620122,
+    "adj_r_squared": 0.5041279782117509,
+    "nobs": 508
+  },
+  "city_models": {
+    "Abuja": {
+      "r_squared": 0.7330012761354601,
+      "adj_r_squared": 0.7246575660146932,
+      "nobs": 265
+    },
+    "Lagos": {
+      "r_squared": 0.4314066258821452,
+      "adj_r_squared": 0.40944379168875167,
+      "nobs": 243
+    }
+  },
+  "top_coefficients": [
+    {
+      "term": "Intercept",
+      "coef": 15.290539689029938,
+      "p_value": 0.0
+    },
+    {
+      "term": "C(furnishing)[T.unknown]",
+      "coef": -0.6723378310195041,
+      "p_value": 7.3534135378946625e-06
+    },
+    {
+      "term": "bedrooms",
+      "coef": 0.46465208359718635,
+      "p_value": 4.622321204665216e-26
+    },
+    {
+      "term": "C(property_type)[T.house]",
+      "coef": 0.407433873507822,
+      "p_value": 0.0010964613164921315
+    },
+    {
+      "term": "C(furnishing)[T.unfurnished]",
+      "coef": 0.3814029922617497,
+      "p_value": 0.6457218935435991
+    },
+    {
+      "term": "markets_within_2_0km",
+      "coef": 0.3298082903954067,
+      "p_value": 8.470464682300418e-05
+    },
+    {
+      "term": "hospitals_within_2_0km",
+      "coef": -0.12574797251661893,
+      "p_value": 0.025404236803388422
+    },
+    {
+      "term": "C(city)[T.Lagos]",
+      "coef": 0.1014496752137366,
+      "p_value": 0.20960695351701986
+    },
+    {
+      "term": "schools_within_2_0km",
+      "coef": -0.03200840030703744,
+      "p_value": 0.5420389372717629
+    },
+    {
+      "term": "distance_to_center_km",
+      "coef": -0.030089081736283094,
+      "p_value": 5.550132805131309e-06
+    }
+  ],
+  "cluster_features": [
+    "log_median_rent",
+    "distance_to_center_km",
+    "schools_within_2_0km",
+    "bus_stops_within_2_0km",
+    "hospitals_within_2_0km",
+    "markets_within_2_0km"
+  ],
+  "notes": [
+    "Coefficients are associations from observational listing data, not causal effects.",
+    "Amenity features depend on OpenStreetMap coverage and may be sparse in some areas.",
+    "Listings are asking rents from one platform and may not represent achieved rents."
+  ]
+}
