@@ -1,0 +1,87 @@
+{
+  "radius_km": 2.0,
+  "cities": {
+    "Abuja": {
+      "bboxes": [
+        {
+          "south": 8.903383645945945,
+          "north": 9.207854054054055,
+          "west": 7.267263732103649,
+          "east": 7.5744225678963515
+        }
+      ],
+      "amenities": {
+        "schools": {
+          "osm_points_in_bbox": 37,
+          "bbox_count": 1,
+          "errors": []
+        },
+        "hospitals": {
+          "osm_points_in_bbox": 21,
+          "bbox_count": 1,
+          "errors": []
+        },
+        "markets": {
+          "osm_points_in_bbox": 9,
+          "bbox_count": 1,
+          "errors": []
+        },
+        "bus_stops": {
+          "osm_points_in_bbox": 225,
+          "bbox_count": 1,
+          "errors": []
+        }
+      }
+    },
+    "Lagos": {
+      "bboxes": [
+        {
+          "south": 6.374045945945945,
+          "north": 6.53483195,
+          "west": 3.2515585993296763,
+          "east": 3.56035665
+        },
+        {
+          "south": 6.374045945945945,
+          "north": 6.53483195,
+          "west": 3.56035665,
+          "east": 3.8691547006703235
+        },
+        {
+          "south": 6.53483195,
+          "north": 6.695617954054055,
+          "west": 3.2515585993296763,
+          "east": 3.56035665
+        },
+        {
+          "south": 6.53483195,
+          "north": 6.695617954054055,
+          "west": 3.56035665,
+          "east": 3.8691547006703235
+        }
+      ],
+      "amenities": {
+        "schools": {
+          "osm_points_in_bbox": 71,
+          "bbox_count": 4,
+          "errors": []
+        },
+        "hospitals": {
+          "osm_points_in_bbox": 331,
+          "bbox_count": 4,
+          "errors": []
+        },
+        "markets": {
+          "osm_points_in_bbox": 9,
+          "bbox_count": 4,
+          "errors": []
+        },
+        "bus_stops": {
+          "osm_points_in_bbox": 135,
+          "bbox_count": 4,
+          "errors": []
+        }
+      }
+    }
+  }
+}
