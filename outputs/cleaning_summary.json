@@ -1,0 +1,27 @@
+{
+  "raw_rows": 977,
+  "raw_unique_urls": 977,
+  "rows_after_listing_id_dedupe": 463,
+  "rows_deduped_removed": 463,
+  "clean_rows": 508,
+  "cities": {
+    "Abuja": 265,
+    "Lagos": 243
+  },
+  "property_types": {
+    "house": 307,
+    "flat": 201
+  },
+  "furnishing": {
+    "unknown": 472,
+    "furnished": 34,
+    "unfurnished": 2
+  },
+  "usd_listings": 4,
+  "monthly_listings": 3,
+  "neighbourhoods": 83,
+  "median_annual_rent_ngn": 12000000.0,
+  "mean_annual_rent_ngn": 21069822.83464567,
+  "usd_to_ngn_assumption": 1600.0,
+  "output": "data\\processed\\listings_clean.csv"
+}

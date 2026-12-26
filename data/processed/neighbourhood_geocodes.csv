@@ -1,0 +1,84 @@
+city,neighbourhood,neighbourhood_slug,lat,lon,display_name,importance,geocode_source
+Abuja,Apo,apo,8.996,7.487,"Apo, Abuja, Nigeria (override)",,manual_override
+Abuja,Apo Resettlement,apo-resettlement,8.9732344,7.504453,"Government Secondary School, Nnanna Ukaegbu Street, Abuja, Municipal Area Council, Federal Capital Territory, 900110, Nigeria",6.618066681921137e-05,nominatim
+Abuja,Area 11,area-11,9.0455045,7.5019933,"Area 11 Masjid, Garki II, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.08006618066681923,nominatim
+Abuja,Asokoro,asokoro,9.0423462,7.5196863,"Asokoro, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21822785325192331,nominatim
+Abuja,Dakibiyu,dakibiyu,9.0411976,7.4206411,"Dakibiyu, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Dakwo,dakwo,9.0765,7.3986,"Central Business District fallback for Dakwo, Abuja, Nigeria",,city_center_fallback
+Abuja,Dawaki,dawaki,9.109,7.387,"Dawaki, Abuja, Nigeria (override)",,manual_override
+Abuja,Durumi,durumi,9.0194624,7.4643335,"Durumi, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Dutse,dutse,9.0765,7.3986,"Central Business District fallback for Dutse, Abuja, Nigeria",,city_center_fallback
+Abuja,Fo1 Layout,fo1-layout,9.0765,7.3986,"Central Business District fallback for Fo1 Layout, Abuja, Nigeria",,city_center_fallback
+Abuja,Gaduwa,gaduwa,9.0045655,7.465752,"Gaduwa Estate Bus Stop, Oladipo Diya Road, Gudu, Abuja, Municipal Area Council, Federal Capital Territory, 900104, Nigeria",6.618066681921137e-05,nominatim
+Abuja,Galadimawa,galadimawa,8.992,7.421,"Galadimawa, Abuja, Nigeria (override)",,manual_override
+Abuja,Garki,garki,9.031,7.482,"Garki, Abuja, Nigeria (override)",,manual_override
+Abuja,Gudu,gudu,9.0081772,7.4799035,"Gudu, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Guzape,guzape,9.0112476,7.507273,"Guzape, Abuja, Municipal Area Council, Federal Capital Territory, 900110, Nigeria",0.21339951400015256,nominatim
+Abuja,Gwarinpa,gwarinpa,9.1103,7.4114,"Gwarinpa, Abuja, Nigeria (override)",,manual_override
+Abuja,Idu Industrial,idu-industrial,9.0765,7.3986,"Central Business District fallback for Idu Industrial, Abuja, Nigeria",,city_center_fallback
+Abuja,Jabi,jabi,9.0743,7.4213,"Jabi, Abuja, Nigeria (override)",,manual_override
+Abuja,Jahi,jahi,9.1096209,7.4387542,"Jahi, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Kado,kado,9.089,7.437,"Kado, Abuja, Nigeria (override)",,manual_override
+Abuja,Karmo,karmo,9.0765,7.3986,"Central Business District fallback for Karmo, Abuja, Nigeria",,city_center_fallback
+Abuja,Karsana,karsana,9.0765,7.3986,"Central Business District fallback for Karsana, Abuja, Nigeria",,city_center_fallback
+Abuja,Katampe,katampe,9.1028513,7.4617179,"Katampe, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Katampe Extension,katampe-extension,9.126,7.427,"Katampe Extension, Abuja, Nigeria (override)",,manual_override
+Abuja,Katampe Main,katampe-main,9.0765,7.3986,"Central Business District fallback for Katampe Main, Abuja, Nigeria",,city_center_fallback
+Abuja,Kaura,kaura,9.003157,7.4456131,"Kaura, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Kubwa,kubwa,9.1538,7.322,"Kubwa, Abuja, Nigeria (override)",,manual_override
+Abuja,Kuje,kuje,9.0765,7.3986,"Central Business District fallback for Kuje, Abuja, Nigeria",,city_center_fallback
+Abuja,Kukwaba,kukwaba,9.0339259,7.4496812,"Kukwaba, Abuja, Municipal Area Council, Federal Capital Territory, 900104, Nigeria",0.21339951400015256,nominatim
+Abuja,Life Camp,life-camp,9.089,7.412,"Life Camp, Abuja, Nigeria (override)",,manual_override
+Abuja,Lokogoma,lokogoma,8.9664033,7.4732799,"Basic Estate, Lokogoma, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.08006618066681923,nominatim
+Abuja,Lugbe,lugbe,8.9910376,7.3574905,"CBN Quaters Lugbe Phase 2, Abuja, Municipal Area Council, Federal Capital Territory, 900107, Nigeria",0.13339951400015257,nominatim
+Abuja,Mabushi,mabushi,9.0837669,7.4493904,"Mabushi, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Maitama,maitama,9.0900989,7.4908053,"Maitama, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Mbora,mbora,9.0765,7.3986,"Central Business District fallback for Mbora, Abuja, Nigeria",,city_center_fallback
+Abuja,Mpape,mpape,8.9574377,7.3672039,"New Police Station Road Mpape, Emmanuel Mbaka Boulevard, Abuja, Municipal Area Council, Federal Capital Territory, 900107, Nigeria",6.618066681921137e-05,nominatim
+Abuja,Utako,utako,9.0678,7.4379,"Utako, Abuja, Nigeria (override)",,manual_override
+Abuja,Wuse,wuse,9.067,7.467,"Wuse, Abuja, Nigeria (override)",,manual_override
+Abuja,Wuse 2,wuse-2,9.0724,7.4814,"Wuse 2, Abuja, Nigeria (override)",,manual_override
+Abuja,Wuye,wuye,9.0497696,7.4425337,"Wuye, Abuja, Municipal Area Council, Federal Capital Territory, Nigeria",0.21339951400015256,nominatim
+Abuja,Zone 2,zone-2,9.0552729,7.4662595,"Smart Temple, Zone 3, AMAC Plaza, Suite B8.2 Nanka Close,, Sultan Abubakar Way, Wuse, Abuja, Municipal Area Council, Federal Capital Territory, 900001, Nigeria",6.618066681921137e-05,nominatim
+Abuja,Zone 4,zone-4,9.06365,7.4748552,"Zone 4 Bus Stop, Herbert Macaulay Way, Wuse, Abuja, Municipal Area Council, Federal Capital Territory, 900281, Nigeria",6.618066681921137e-05,nominatim
+Abuja,Zone 6,zone-6,9.0676516,7.4634934,"Zone 6 Bus Stop, Herbert Macaulay Way, Wuse, Abuja, Municipal Area Council, Federal Capital Territory, 900285, Nigeria",6.618066681921137e-05,nominatim
+Lagos,Ado,ado,6.621566,3.7028215,"Ado, Epe, Lagos, Nigeria",0.14672166857404437,nominatim
+Lagos,Ago Palace,ago-palace,6.5030378,3.3059629,"Ago Palace, Oshodi/Isolo, Lagos, 100263, Nigeria",0.16006974059662774,nominatim
+Lagos,Ajah,ajah,6.4667,3.5667,"Ajah, Lagos, Nigeria (override)",,manual_override
+Lagos,Akowonjo,akowonjo,6.6104787,3.3103079,"Akowonjo, Agege, Lagos, 102213, Nigeria",0.14670666742961772,nominatim
+Lagos,Alapere,alapere,6.5882429,3.3977205,"Alapere Street, Oruba, Ketu, Kosofe, Lagos, 100247, Nigeria",0.053403073929961055,nominatim
+Lagos,Awoyaya,awoyaya,6.4697148,3.7045571,"Awoyaya, Ibeju Lekki, Lagos, Nigeria",0.1600375013351644,nominatim
+Lagos,Badore,badore,6.5099252,3.6159537,"Badore, Eti Osa, Lagos, 101245, Nigeria",0.14670416800183103,nominatim
+Lagos,Banana Island,banana-island,6.4600581,3.4593152,"Banana Island, Lekki Phase I, Eti Osa, Lagos, Nigeria",0.1507975276546128,nominatim
+Lagos,Ebute,ebute,6.4692009,3.3719656,"Ebute Metta Creek, Ijora, Apapa, Lagos, Nigeria",0.14673640726329437,nominatim
+Lagos,Gbagada,gbagada,6.5583,3.3903,"Gbagada, Lagos, Nigeria (override)",,manual_override
+Lagos,Gra,gra,6.5767893,3.3839838,"Ogudu GRA Estate, Ogudu, Ketu, Kosofe, Lagos, Nigeria",0.08006974059662772,nominatim
+Lagos,Gra Phase 1,gra-phase-1,6.6184563,3.3654756,"CMD Road Magodo GRA Phase 2, Magodo, Shangisha, Kosofe, Lagos, 100248, Nigeria",0.05337333409628439,nominatim
+Lagos,Igbogbo,igbogbo,6.5913074,3.5171269,"Igbogbo, Ìkòròdú, Lagos, 104214, Nigeria",0.1467076302738994,nominatim
+Lagos,Ikate,ikate,6.4428,3.4887,"Ikate, Lagos, Nigeria (override)",,manual_override
+Lagos,Ikate Elegushi,ikate-elegushi,6.4362385,3.4902644,"The Apostolic Church Nigeria, Oba Yekini Elegushi Road, Ikate, Chisco, Lekki Phase I, Eti Osa, Lagos, 101244, Nigeria",6.974059662771065e-05,nominatim
+Lagos,Ikeja,ikeja,6.6018,3.3515,"Ikeja, Lagos, Nigeria (override)",,manual_override
+Lagos,Ikota,ikota,6.449,3.556,"Ikota, Lagos, Nigeria (override)",,manual_override
+Lagos,Ikoyi,ikoyi,6.45,3.4333,"Ikoyi, Lagos, Nigeria (override)",,manual_override
+Lagos,Kosofe,kosofe,6.581974,3.4148359,"Kosofe, Lagos, Nigeria",0.36615672375168384,nominatim
+Lagos,Lakowe,lakowe,6.467313,3.7318468,"Lakowe, Awoyaya, Ibeju Lekki, Lagos, Nigeria",0.14670416800183103,nominatim
+Lagos,Lekki,lekki,6.4474,3.4723,"Lekki, Lagos, Nigeria (override)",,manual_override
+Lagos,Lekki Expressway,lekki-expressway,6.4415562,3.5299411,"First Bank of Nigeria, Lekki-Epe Expressway, Eleganza, Lekki Peninsula II, Eti Osa, Lagos, Nigeria",6.974059662771065e-05,nominatim
+Lagos,Lekki Ibeju,lekki-ibeju,6.4711251,3.8147504,"Ibeju Lekki, Lagos, Nigeria",0.32363080181052895,nominatim
+Lagos,Lekki Phase 1,lekki-phase-1,6.4502,3.482,"Lekki Phase 1, Lagos, Nigeria (override)",,manual_override
+Lagos,Ogba,ogba,6.6327,3.3411,"Ogba, Lagos, Nigeria (override)",,manual_override
+Lagos,Ogombo,ogombo,6.4503484,3.6137358,"Ogombo, Sangotedo, Eti Osa, Lagos, 101245, Nigeria",0.14670416800183103,nominatim
+Lagos,Ojodu Berger,ojodu-berger,6.6415639,3.3685088,"Ojodu Berger, Ikeja, Lagos, 100248, Nigeria",0.14670666742961772,nominatim
+Lagos,Old Ikoyi,old-ikoyi,6.453979,3.4203498,"Old Federal Secretariat Complex, Dolphin Estate, Ikoyi, Eti Osa, Lagos, Nigeria",0.08006974059662772,nominatim
+Lagos,Ologolo,ologolo,6.4316984,3.5175312,"Ologolo Road, Igbo Efon, Igbo-Efon, Jakande, Eti Osa, Lagos, 101244, Nigeria",0.053403073929961055,nominatim
+Lagos,Oniru,oniru,6.4367405,3.4189453,"Oniru, Ozumba Mbadiwe Avenues, Dolphin Estate, Victoria Island, Eti Osa, Lagos, 332222, Nigeria",6.974059662771065e-05,nominatim
+Lagos,Oregun,oregun,6.6010014,3.3644638,"Oregun, Alausa, Ikeja, Lagos, 100281, Nigeria",0.14673640726329437,nominatim
+Lagos,Oribanwa,oribanwa,6.4541,3.3947,"Lagos Island fallback for Oribanwa, Lagos, Nigeria",,city_center_fallback
+Lagos,Osapa,osapa,6.4445362,3.5083077,"Osapa London, Jakande, Eti Osa, Lagos, 101244, Nigeria",0.14673640726329437,nominatim
+Lagos,Parkview,parkview,6.4624174,3.4426058,"Parkview Estate, Banana Island, Ikoyi, Eti Osa, Lagos, Nigeria",0.08006974059662772,nominatim
+Lagos,Sangotedo,sangotedo,6.472,3.628,"Sangotedo, Lagos, Nigeria (override)",,manual_override
+Lagos,Shomolu,shomolu,6.5335645,3.3841634,"Shomolu, Lagos, Nigeria",0.32771111640952466,nominatim
+Lagos,Surulere,surulere,6.4969,3.353,"Surulere, Lagos, Nigeria (override)",,manual_override
+Lagos,Victoria Garden City,victoria-garden-city,6.4640452,3.5465209,"Victoria Garden City, Eleganza, Ajah, Eti Osa, Lagos, Nigeria",0.3212490653681812,nominatim
+Lagos,Victoria Island,victoria-island,6.4281,3.4219,"Victoria Island, Lagos, Nigeria (override)",,manual_override
+Lagos,Yaba,yaba,6.5095,3.3711,"Yaba, Lagos, Nigeria (override)",,manual_override
